@@ -1,0 +1,6 @@
+{
+  "name": "Zip Code Serviceability Checker",
+  "description": "Check if your ZIP code is within our service area, with live location details, contact numbers, and booking links.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
